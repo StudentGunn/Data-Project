@@ -28,3 +28,44 @@ The results show associations in this dataset. They do not prove that a particul
 - Use exploratory analysis to understand the data and look for patterns.
 - Apply and evaluate at least three different data-mining methods.
 - Explain what the results do and do not tell us.
+
+
+
+#How to install
+
+You need Python installed to run the notebook. Open a terminal in the project folder, where requirements.txt` is located, and create a virtual environment:
+
+*Windows (PowerShell):
+
+```powershell
+py -m venv .venv
+.\.venv\Scripts\Activate.ps1
+```
+
+*macOS/Linux:
+
+`bash
+python3 -m venv .venv
+source .venv/bin/activate
+
+Then install the project packages:
+
+`bash
+python -m pip install --upgrade pip
+python -m pip install -r requirements.txt
+`
+
+#How to recreate the Jupyter Notebook analysis
+
+Keep SteamGames.csv in the project folder beside FinalProject.ipynb. The notebook reads this original dataset, creates or overwrites CleanSteamGames.csv, and uses the cleaned file in later analysis steps.
+
+1. Start Jupyter from the project folder:
+
+   `bash
+   python -m jupyter notebook
+   `
+
+2. Open FinalProject.ipynb.
+3. Run all cells from top to bottom so the data is loaded and prepared before the analysis cells use it.
+
+In VS Code, open the project folder and notebook, select the .venv Python environment as the notebook kernel, and choose Run All.
