@@ -1,60 +1,30 @@
-Project Overview
-You will select a real-world dataset and investigate a meaningful question using the methods developed throughout the course. Your work should demonstrate that the conclusions of a data mining study depend not only on the algorithm, but also on how the data objects, attributes, transformations, similarity measures, and evaluation criteria are defined.
+#Project Overview
 
-Objective: This Project focuses on Understanding/Analysis of Data Minning
-DataSet:Steam Store CSV By: Martin Bustos
+This is my Data Mining final project. I am using a Steam Store games dataset by Martin Bustos to look at what characteristics are associated with player attention on Steam.
 
-
-
-Project Learning Objectives
-• Formulate a data mining question that is appropriate for the chosen data.
-• Define the data objects, attributes, and unit of analysis explicitly.
-• Assess data quality and justify cleaning decisions instead of applying them mechanically.
-• Apply appropriate aggregation, sampling, transformation, scaling, discretization, or feature engineering.
-• Use exploratory data analysis to identify candidate patterns and guide later mining choices.
-• Apply at least three substantially different data mining techniques that fit the research question.
-• Evaluate discovered patterns quantitatively and interpret them in the application domain.
-• Demonstrate how at least one preprocessing/modeling choice changes the conclusions.
-• Communicate results in a reproducible, professional report and presentation.
-
-
-
-
-
-Project Outline:
-                |   
-                |
-                |
-                CleanSteamGames.csv
-                |
-                |
-                FinalProject.ipynb(Jupiter Notebook)
-                |
-                |
-                README.MD
-                |
-                |
-                Steamgames.csv
-
-
-#Project Focus and Research Question
-
-This project will define popularity in terms of player attention (10%), measured using peak concurrent users (CCU), positive reviews, and the midpoint of estimated owners.
+For this project, I define a game as **Popular** if it is in the top 10% of a combined score made from its percentile ranks for peak concurrent players (Peak CCU), positive reviews, and the midpoint of its estimated owner range. This is a working definition for the analysis, not a universal definition of popularity.
 
 *Research question: Which characteristics are associated with player attention for games listed on Steam?
 
-Inital Questions before Refined: 
+#Project Focus
 
-Problem: What exactly makes a game published on Steam Game Popular, Does it have to do with Genre/Publisher or Release Dates, What attributes would you want if you wanted to create a popular game on Steam Games?
+The project goes through data understanding, data-quality checks, cleaning and preprocessing, exploratory analysis, pattern discovery, and evaluation. I use association rules, k-means clustering, and anomaly detection to look at different patterns in the data. I also check how some results change when I change the popularity cutoff or the method settings.
 
+My first questions were broader: what makes a Steam game popular, which genres are popular, what attributes stand out, and how do popular and less popular games compare? I narrowed those questions to the research question above so I could define what I mean by popularity and analyze it consistently.
 
-Question 1: Based on the popular Genres, what makes it so popular?
-Question 2: What makes a game popular?
-Question 3: What attributes are outliers?
-Question 4: What games are most popular and what common attributes do they have?
-Question 5: Do any of the attributes have any co-relation to each other?
-Question 5: What games are unpopular and what attributes do they have in common, Publisher, Release date, Concurrent players etc..
+The results show associations in this dataset. They do not prove that a particular feature causes a game to become popular or predict commercial success.
 
+#Project Files
 
+- SteamGames.csv - the original Steam Store dataset.
+- CleanSteamGames.csv - the cleaned dataset used for the analysis (125,744 rows and 29 columns).
+- FinalProject.ipynb - the notebook with the data checks, analysis, methods, evaluation, and conclusions.
+- README.MD - this project overview.
 
-Focus: To Disect/Analysis the dataset with a specfic Research Questions, To gain a understanding of the dataset. Including Data Understanding, Data Quailty, PreProcessing, Eplotary Data Anaylsis,Pattern Discovery, Evluation, Descion senstivey Anyalisi, and Interpertaion. 
+#Project Goals
+
+- Describe the data objects, attributes, and unit of analysis.
+- Check data quality and explain the cleaning choices.
+- Use exploratory analysis to understand the data and look for patterns.
+- Apply and evaluate at least three different data-mining methods.
+- Explain what the results do and do not tell us.
